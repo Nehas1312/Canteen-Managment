@@ -1,0 +1,37 @@
+{
+  "expo": {
+    "name": "CanteenManagement",
+    "slug": "CanteenManagement",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/39.png",
+    "userInterfaceStyle": "light",
+    "newArchEnabled": true,
+    "splash": {
+      "image": "./assets/splash-icon.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#ffffff"
+    },
+    "ios": {
+      "supportsTablet": true
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/adaptive-icon.png",
+        "backgroundColor": "#ffffff"
+      },
+      "package": "com.canteen.CanteenManagement"
+    },
+    "web": {
+      "favicon": "./assets/favicon.png"
+    },
+    "plugins": [
+      "expo-secure-store"
+    ],
+    "extra": {
+      "eas": {
+        "projectId": "70603d89-fb50-4391-9f51-2a352682673e"
+      }
+    }
+  }
+}
