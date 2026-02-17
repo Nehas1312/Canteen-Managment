@@ -1,7 +1,0 @@
-mongodb+srv://thisisraghunani:canteenmanagement@canteenmanagement.xrh2l.mongodb.net/canteen?retryWrites=true&w=majority&appName=CanteenManagement/foodItemsDB
-
-
-
-
-
-mongodb+srv://csd:csd@cluster0.ydez7e6.mongodb.net/?retryWrites=true&w=majority&appName=Cluster0
